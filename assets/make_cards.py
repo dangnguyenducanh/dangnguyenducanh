@@ -139,11 +139,16 @@ def work_svg() -> str:
 
 # --- projects: one clickable card each ---------------------------------------------------------------
 PROJECTS = [
-    ("energy", "♞", "AGENTS · TEXT2SQL", "Energy Copilot", "Ask your house how much the fridge costs.",
-     ["11-node LangGraph agent: the LLM fills a query plan, code compiles it to parameterized SQL.",
-      "sqlglot guard, read-only, one home; every number traces back to a query row.",
-      "11 skills, 25 tools on bge-m3 + pgvector HNSW: skill hit@1 1.0, tool P/R 0.786 / 0.964."],
-     ["Python", "FastAPI", "TimescaleDB", "pgvector", "LangGraph"]),
+    ("mars", "♞", "SEGMENTATION", "Mars Terrain Segmentation", "Soil, bedrock, sand or big rock, for every pixel a rover sees.",
+     ["DeepLabV3+ (ResNet-50) labels Curiosity navcam images from NASA JPL's AI4MARS.",
+      "0.825 mIoU on expert labels (all-soil baseline 0.128); sand IoU 0.974.",
+      "Big rock is 0.04% of pixels: 96.6% found, but false alarms hold its IoU to 0.40."],
+     ["PyTorch", "DeepLabV3+", "Gradio", "Docker"]),
+    ("bone", "♚", "MEDICAL IMAGING", "Bone Age from Hand X-Rays", "A child's hand X-ray in, bone age in months out.",
+     ["ResNet-50 plus the child's sex predicts bone age on RSNA Pediatric Bone Age.",
+      "6.69 months MAE on 1,262 held-out children, 79% below the per-sex baseline.",
+      "Bias +0.6 months; error highest under 2 years (9.1), lowest from 10 up (5.5–5.8)."],
+     ["PyTorch", "ResNet-50", "Docker"]),
     ("receipts", "♜", "DOCUMENT AI", "Receipt Reader", "Photo in, structured receipt out, in about 0.25 s.",
      ["OpenCV cleanup → GPU PaddleOCR → LayoutLMv3 fields and line items → spending categories.",
       "SROIE field F1 0.65 → 0.83; fully-correct receipts 44% → 61%.",
