@@ -105,9 +105,10 @@ def panel(x: float, y: float, w: float, h: float) -> str:
 def work_svg() -> str:
     c = Card(900, 436, "What I work on",
              "What I work on. AI Engineer at the Research Institute of Posts and Telecommunications since March 2025: "
-             "multi-agent systems (LangGraph pipelines, 110+ chatbots in production), retrieval and search on Qdrant and "
-             "FastAPI, and model distillation into local open-weights models. Undergraduate researcher with the University "
-             "of Luxembourg since March 2026: multi-step agents that turn UI designs into working HTML/CSS/JavaScript.", seed=12)
+             "a multi-agent chatbot platform (a LangGraph DAG pipeline, 110+ chatbots in production), search latency (about 9 s "
+             "cut with per-node timeouts), and distillation into a local open-weights model on 110k+ chat messages. Undergraduate "
+             "researcher with the University of Luxembourg since August 2026: multi-step agents that turn UI designs into "
+             "HTML/CSS/JavaScript, extending a published benchmark.", seed=12)
     c.header("WHAT I WORK ON · CURRENT POSITION", "Two boards, one player.")
     c.add(panel(28, 96, 562, 248), panel(604, 96, 268, 248))
     c.add(piece("♚", 58, 140, 30, white=True),
@@ -115,21 +116,21 @@ def work_svg() -> str:
     c.text_block(82, 142, "Research Institute of Posts and Telecommunications · Mar 2025 – present", 490, 12, "Regular", MUTED)
     y = 178
     for ch, label, desc in [
-        ("♞", "Multi-agent systems", "LangGraph pipelines with parallel steps, fallbacks and real-time streaming. 110+ chatbots in production."),
-        ("♝", "Retrieval & search", "Vector and keyword search services on Qdrant and FastAPI, profiled and tuned for low latency."),
-        ("♛", "Model distillation", "Fine-tuning local open-weights models on production chats to replace paid cloud-LLM calls."),
+        ("♞", "Multi-agent systems", "A LangGraph DAG pipeline with parallel nodes on FastAPI and Qdrant. 110+ chatbots in production."),
+        ("♝", "Search latency", "Diagnosed slow search logic and added automated per-node timeouts: about 9 s off a node's average latency."),
+        ("♛", "Model distillation", "Full fine-tuning of a local open-weights model on 110k+ chat messages: data stays on-premise, cloud LLM costs drop."),
     ]:
         c.add(piece(ch, 58, y + 4, 20))
         c.add(f'<text x="82" y="{y}" font-size="13.5" font-weight="700" fill="{CREAM}">{c.t(label)}</text>')
         y += 17 + c.text_block(82, y + 17, desc, 490, 12.5, "Regular", LAV, lh=16) + 10
     c.add(piece("♜", 632, 138, 28, white=True))
     h = c.text_block(656, 122, "Undergraduate Researcher", 200, 15.5, "Black", CREAM)
-    h += c.text_block(656, 124 + h, "University of Luxembourg · Mar 2026 – present", 200, 12, "Regular", MUTED)
+    h += c.text_block(656, 124 + h, "University of Luxembourg · Aug 2026 – present", 200, 12, "Regular", MUTED)
     y = 140 + h + 12
     c.add(piece("♝", 632, y + 4, 20),
           f'<text x="656" y="{y}" font-size="13.5" font-weight="700" fill="{CREAM}">{c.t("UI2Code agents")}</text>')
-    c.text_block(656, y + 17, "Multi-step agents that turn UI designs into working HTML/CSS/JS: refinement loops, "
-                 "visual feedback, stopping policies.", 196, 12.5, "Regular", LAV, lh=16)
+    c.text_block(656, y + 17, "Multi-step agents that turn UI designs into HTML/CSS/JS, extending a published benchmark: "
+                 "refinement loops, stopping policies, CLIP score.", 196, 12.5, "Regular", LAV, lh=16)
     c.heckler(58, 418, ["110+ bots in production. Zero of them play chess. Yet.",
                         "Distilled a cloud LLM into a local one. The API bill felt that.",
                         "Agents that write UI code. Pixel-perfect? Pixel-ish.",
@@ -194,15 +195,13 @@ def project_svg(slug, ch, kicker, title, tagline, bullets, stack) -> str:
 
 # --- stack: the army ------------------------------------------------------------------------------------
 ARMY = [
-    ("♛", "Languages", "the royal family", [("python", "Python"), ("typescript", "TypeScript"), ("openjdk", "Java"),
-                                            ("cplusplus", "C++"), ("dotnet", "C#")]),
-    ("♞", "AI / LLM", "the attack", [("pytorch", "PyTorch"), ("numpy", "NumPy"), ("huggingface", "Hugging Face"),
-                                     ("langgraph", "LangGraph"), ("langchain", "LangChain"), ("opencv", "OpenCV"),
-                                     ("paddlepaddle", "PaddleOCR")]),
+    ("♛", "Languages", "the royal family", [("python", "Python"), (None, "SQL")]),
+    ("♞", "AI / LLM", "the attack", [("pytorch", "PyTorch"), ("huggingface", "Hugging Face"), ("langgraph", "LangGraph"),
+                                     ("langchain", "LangChain")]),
+    ("♝", "Computer vision", "the long diagonals", [("opencv", "OpenCV"), ("paddlepaddle", "PaddleOCR")]),
     ("♜", "Backend & data", "the castle", [("fastapi", "FastAPI"), ("postgresql", "PostgreSQL"), (None, "pgvector"),
-                                            ("qdrant", "Qdrant"), ("pydantic", "Pydantic")]),
-    ("♝", "Frontend & apps", "the flank", [("react", "React"), ("streamlit", "Streamlit")]),
-    ("♟", "Tools", "the pawn structure", [("git", "Git"), ("pytest", "Pytest"), (None, "tree-sitter"), ("kaggle", "Kaggle")]),
+                                            ("qdrant", "Qdrant"), ("mongodb", "MongoDB")]),
+    ("♟", "Tools", "the pawn structure", [("git", "Git"), ("github", "GitHub"), ("kaggle", "Kaggle")]),
 ]
 
 
@@ -230,9 +229,9 @@ def stack_svg() -> str:
         y += max(48, (line + 1) * 38) + 14
     H = y + 70
     c = Card(900, H, "Tech stack: the army",
-             "Tech stack, ranked like chess pieces. Languages: Python, TypeScript, Java, C++, C#. AI and LLM: PyTorch, NumPy, "
-             "Hugging Face, LangGraph, LangChain, OpenCV, PaddleOCR. Backend and data: FastAPI, PostgreSQL, pgvector, Qdrant, "
-             "Pydantic. Frontend and apps: React, Streamlit. Tools: Git, Pytest, tree-sitter, Kaggle.", seed=31)
+             "Tech stack, ranked like chess pieces. Languages: Python, SQL. AI and LLM: PyTorch, Hugging Face, LangGraph, "
+             "LangChain. Computer vision: OpenCV, PaddleOCR. Backend and data: FastAPI, PostgreSQL, pgvector, Qdrant, MongoDB. "
+             "Tools: Git, GitHub, Kaggle.", seed=31)
     c.header("TECH STACK · THE ARMY", "Every piece I play with.")
     for ch, cat, role, ry, tiles in rows:
         c.add(piece(ch, 54, ry + 27, 26),
@@ -243,7 +242,7 @@ def stack_svg() -> str:
                   logo_tile(slug, tx, ty),
                   f'<text x="{tx + 40:.0f}" y="{ty + 20}" font-size="12.5" font-weight="700" fill="{CREAM}">{c.t(name)}</text>')
     c.heckler(58, H - 18, ["Python is the queen. Obviously.", "LangGraph AND LangChain. Agents all the way down.",
-                           "7 AI pieces, 2 frontend. We know where the love goes.", "C# showed up. Nobody asked, but welcome."],
+                           "Vision got its own bishop. Mars rovers approve.", "Java, C++ and C# resigned. Python accepted."],
               max_w=520)
     return c.render()
 

@@ -38,7 +38,7 @@ Happy to talk about LangGraph, RAG, Text2SQL, document AI and agent evaluation.
 
 ## What I work on
 
-<img src="assets/work.svg" width="100%" alt="What I work on. AI Engineer at the Research Institute of Posts and Telecommunications since March 2025: multi-agent systems (110+ chatbots in production), retrieval and search on Qdrant and FastAPI, and model distillation into local open-weights models. Undergraduate researcher with the University of Luxembourg since March 2026: multi-step agents that turn UI designs into working HTML/CSS/JavaScript." />
+<img src="assets/work.svg" width="100%" alt="What I work on. AI Engineer at the Research Institute of Posts and Telecommunications since March 2025: a multi-agent chatbot platform (a LangGraph DAG pipeline, 110+ chatbots in production), about 9 s cut from a search node with per-node timeouts, and distillation into a local open-weights model on 110k+ chat messages. Undergraduate researcher with the University of Luxembourg since August 2026: multi-step agents that turn UI designs into HTML/CSS/JavaScript." />
 
 <hr />
 
@@ -60,7 +60,7 @@ Happy to talk about LangGraph, RAG, Text2SQL, document AI and agent evaluation.
 
 ## Tech Stack
 
-<img src="assets/stack.svg" width="100%" alt="Tech stack, ranked like chess pieces. Languages: Python, TypeScript, Java, C++, C#. AI and LLM: PyTorch, NumPy, Hugging Face, LangGraph, LangChain, OpenCV, PaddleOCR. Backend and data: FastAPI, PostgreSQL, pgvector, Qdrant, Pydantic. Frontend and apps: React, Streamlit. Tools: Git, Pytest, tree-sitter, Kaggle." />
+<img src="assets/stack.svg" width="100%" alt="Tech stack, ranked like chess pieces. Languages: Python, SQL. AI and LLM: PyTorch, Hugging Face, LangGraph, LangChain. Computer vision: OpenCV, PaddleOCR. Backend and data: FastAPI, PostgreSQL, pgvector, Qdrant, MongoDB. Tools: Git, GitHub, Kaggle." />
 
 <hr />
 
