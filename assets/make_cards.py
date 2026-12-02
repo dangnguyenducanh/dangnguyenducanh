@@ -5,7 +5,7 @@
   assets/stack.svg       "the army": the tech stack, ranked like chess pieces
 
     pip install fonttools && python assets/make_cards.py
-The content lives in this file: edit it and re-run. It doesn't change daily, so the stats Action skips it.
+The content lives in this file: edit it and re-run.
 Brand logos: Simple Icons paths (CC0) in assets/fonts/brands.json; the brands are trademarks of their owners.
 """
 import html

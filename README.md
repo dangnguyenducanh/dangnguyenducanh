@@ -62,15 +62,6 @@ Happy to talk about LangGraph, RAG, Text2SQL, document AI and agent evaluation.
 
 <img src="assets/stack.svg" width="100%" alt="Tech stack, ranked like chess pieces. Languages: Python, SQL. AI and LLM: PyTorch, Hugging Face, LangGraph, LangChain. Computer vision: OpenCV, PaddleOCR. Backend and data: FastAPI, PostgreSQL, pgvector, Qdrant, MongoDB. Tools: Git, GitHub, Kaggle." />
 
-<hr />
-
-## Match stats ♟
-
-<div align="center">
-<img src="assets/stats.svg" width="100%" alt="Match report: my GitHub year as a chess game, with contributions, commits, pull requests, public repos, stars and longest streak, a made-up dev Elo, my languages as chess pieces, and a pawn heckling the numbers. Refreshed daily." />
-<img src="assets/munch.svg" width="100%" alt="Animated: a googly-eyed pawn hops across my contribution calendar and eats every active day, then burps. Refreshed daily." />
-</div>
-
 <br />
 
 <div align="center">
