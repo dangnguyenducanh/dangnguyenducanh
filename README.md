@@ -12,7 +12,7 @@
 <tr>
 <td align="center">
 <p><b>AI Engineer @ Research Institute of Posts and Telecommunications</b></p>
-<p><i>B.S. Information Technology @ PTIT, Hanoi · GPA 3.7/4.0</i></p>
+<p><i>B.S. Information Technology @ PTIT, Hanoi </i></p>
 <p><i>Undergraduate Researcher (AI Agents · UI2Code) with University of Luxembourg</i></p>
 <img src="https://img.shields.io/badge/Focus-Agentic%20AI-orange?style=flat-square" />
 <img src="https://img.shields.io/badge/Production-110%2B%20bots-brightgreen?style=flat-square" />
