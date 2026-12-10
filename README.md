@@ -26,4 +26,4 @@ Happy to talk about LangGraph, RAG, Text2SQL, document AI and agent evaluation.
 
 ## Tech Stack
 
-<img src="assets/tech-stack.svg" alt="Tech stack: Python, TypeScript, PyTorch, Hugging Face, LangChain, LangGraph, OpenCV, FastAPI, React, PostgreSQL, Qdrant, MongoDB, Docker, Git." />
+<img src="assets/tech-stack.svg?v=2" alt="Tech stack: Python, SQL, TypeScript, PyTorch, Hugging Face, LangChain, LangGraph, OpenCV, PaddleOCR, FastAPI, React, PostgreSQL, Qdrant, MongoDB, Docker, Git." />
