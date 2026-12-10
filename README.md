@@ -8,18 +8,6 @@
 <a href="mailto:ducanhdn.ptit@gmail.com"><img src="https://img.shields.io/badge/Email-ducanhdn.ptit-fcd34d?style=for-the-badge&logo=gmail&logoColor=white&labelColor=16195a" alt="Email" /></a>
 </p>
 
-<table style="border: none;">
-<tr>
-<td align="center">
-<p><b>AI Engineer @ Research Institute of Posts and Telecommunications</b></p>
-<p><i>B.S. Information Technology @ PTIT, Hanoi </i></p>
-<p><i>Undergraduate Researcher (AI Agents · UI2Code) with University of Luxembourg</i></p>
-<img src="https://img.shields.io/badge/Focus-Agentic%20AI-orange?style=flat-square" />
-<img src="https://img.shields.io/badge/Production-110%2B%20bots-brightgreen?style=flat-square" />
-<img src="https://img.shields.io/badge/Based%20in-Hanoi%2C%20VN-blue?style=flat-square" />
-</td>
-</tr>
-</table>
 </div>
 
 <hr />
@@ -36,34 +24,6 @@ Happy to talk about LangGraph, RAG, Text2SQL, document AI and agent evaluation.
 
 <hr />
 
-## What I work on
-
-<img src="assets/work.svg" width="100%" alt="What I work on. AI Engineer at the Research Institute of Posts and Telecommunications since March 2025: a multi-agent chatbot platform (a LangGraph DAG pipeline, 110+ chatbots in production), about 9 s cut from a search node with per-node timeouts, and distillation into a local open-weights model on 110k+ chat messages. Undergraduate researcher with the University of Luxembourg since August 2026: multi-step agents that turn UI designs into HTML/CSS/JavaScript." />
-
-<hr />
-
-## Featured projects
-
-<p align="center">
-<a href="https://github.com/dangnguyenducanh/Zalo-Tele-intergrated-financial-apps"><img src="assets/proj-finance.svg" width="49%" alt="Zalo + Telegram Finance App: a LangGraph multi-agent chatbot on Telegram and Zalo that plans spending and answers money questions; RRF routing hit@1 98.2% on 55 questions; receipt KIE F1 52.4% to 78.9%; live at sochitieu-btl.vercel.app." /></a>
-<a href="https://github.com/dangnguyenducanh/vector_search-from-scratch"><img src="assets/proj-vector.svg" width="49%" alt="Vector Search Engine from scratch: HNSW on flat arrays with Numba and a lock-free parallel build, 0.982 recall@10 at 0.15 ms/query on 120k AG News embeddings, 57x faster than exact search, recall within 0.009 of hnswlib and FAISS." /></a>
-<a href="https://github.com/dangnguyenducanh/mars-terrain-segmentation"><img src="assets/proj-mars.svg" width="49%" alt="Mars Terrain Segmentation: DeepLabV3+ labels every pixel of a Curiosity navcam image as soil, bedrock, sand or big rock; 0.825 mIoU on NASA JPL's AI4MARS expert labels, sand IoU 0.974." /></a>
-<a href="https://github.com/dangnguyenducanh/bone-age-estimation"><img src="assets/proj-bone.svg" width="49%" alt="Bone Age from Hand X-Rays: a ResNet-50 plus the child's sex predicts bone age; 6.69 months MAE on 1,262 held-out children from RSNA Pediatric Bone Age, 79% below the per-sex baseline." /></a>
-<a href="https://github.com/dangnguyenducanh/receipts-reader"><img src="assets/proj-receipts.svg" width="49%" alt="Receipt Reader: OpenCV, PaddleOCR and LayoutLMv3 turn a receipt photo into structured data in about 0.25 s; SROIE field F1 0.65 to 0.83." /></a>
-<a href="https://github.com/dangnguyenducanh/ytb"><img src="assets/proj-ytb.svg" width="49%" alt="YouTube Summarizer: Qwen3-0.6B turns a YouTube link into structured notes; fine-tuning and faithfulness evaluation in progress." /></a>
-</p>
-<p align="center">
-<a href="https://sochitieu-btl.vercel.app"><img src="https://img.shields.io/badge/Finance%20app%20live-sochitieu--btl.vercel.app-fcd34d?style=for-the-badge&logo=vercel&logoColor=white&labelColor=16195a" alt="Finance app live demo: sochitieu-btl.vercel.app" /></a>
-</p>
-
-<hr />
-
 ## Tech Stack
 
-<img src="assets/stack.svg" width="100%" alt="Tech stack, ranked like chess pieces. Languages: Python, SQL. AI and LLM: PyTorch, Hugging Face, LangGraph, LangChain. Computer vision: OpenCV, PaddleOCR. Backend and data: FastAPI, PostgreSQL, pgvector, Qdrant, MongoDB. Tools: Git, GitHub, Kaggle." />
-
-<br />
-
-<div align="center">
-<sub>Vietnamese (native) · English (IELTS 6.0) — open to AI Engineer (LLM) roles and research collaborations. Your move ♟</sub>
-</div>
+<img src="assets/stack.svg" alt="Tech stack: Python, TypeScript, PyTorch, Hugging Face, LangChain, LangGraph, OpenCV, FastAPI, React, PostgreSQL, Qdrant, MongoDB, Docker, Git." />

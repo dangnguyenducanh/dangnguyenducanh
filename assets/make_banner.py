@@ -1,6 +1,6 @@
 """Generate assets/banner.svg: animated profile banner.
 
-Night sky over an endless chessboard; a googly-eyed pawn (the "agent") bounces and talks,
+Dusk sky over an endless chessboard; a googly-eyed pawn (the "agent") bounces and talks,
 a knight hops in L-moves, stars twinkle. Pure SVG + CSS keyframes, fonts embedded as
 subsets, so it renders inside GitHub's <img> sandbox (no external requests).
 
@@ -197,13 +197,13 @@ text{{font-family:LB,Lato,'Segoe UI',system-ui,sans-serif}}
 <defs>
 <clipPath id="card"><rect width="{W}" height="{H}" rx="26"/></clipPath>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#060a22"/><stop offset=".45" stop-color="#16195a"/>
-<stop offset=".64" stop-color="#4b2a82"/><stop offset=".7" stop-color="#8b3f8f"/></linearGradient>
+<stop offset="0" stop-color="#2a3b8f"/><stop offset=".45" stop-color="#4a56b8"/>
+<stop offset=".64" stop-color="#8d72d0"/><stop offset=".7" stop-color="#e29ac4"/></linearGradient>
 <linearGradient id="fog" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#7a3d8e"/><stop offset=".35" stop-color="#3a2873" stop-opacity=".75"/>
-<stop offset="1" stop-color="#1a1650" stop-opacity="0"/></linearGradient>
+<stop offset="0" stop-color="#c47fbd"/><stop offset=".35" stop-color="#6a5cba" stop-opacity=".75"/>
+<stop offset="1" stop-color="#3d3c9a" stop-opacity="0"/></linearGradient>
 <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#060a22" stop-opacity=".82"/><stop offset=".55" stop-color="#060a22" stop-opacity="0"/></linearGradient>
+<stop offset="0" stop-color="#1b2262" stop-opacity=".6"/><stop offset=".55" stop-color="#1b2262" stop-opacity="0"/></linearGradient>
 <radialGradient id="halo"><stop offset="0" stop-color="#fde68a" stop-opacity=".45"/><stop offset="1" stop-color="#fde68a" stop-opacity="0"/></radialGradient>
 <linearGradient id="pawn" x1="0" y1="0" x2="1" y2="0">
 <stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#ede9fe"/><stop offset="1" stop-color="#b9b2ef"/></linearGradient>
@@ -219,10 +219,10 @@ text{{font-family:LB,Lato,'Segoe UI',system-ui,sans-serif}}
 {stars}
 <g fill="{GOLD}">{sparkles}</g>
 <g class="shoot"><line x1="-120" y1="-42" x2="0" y2="0" stroke="url(#trail)" stroke-width="2.2" stroke-linecap="round"/></g>
-<rect y="{HORIZON}" width="{W}" height="{H - HORIZON}" fill="#1a1650"/>
-<g fill="#7468d6" fill-opacity=".5">{board()}</g>
+<rect y="{HORIZON}" width="{W}" height="{H - HORIZON}" fill="#3d3c9a"/>
+<g fill="#b3abf5" fill-opacity=".5">{board()}</g>
 <rect y="{HORIZON}" width="{W}" height="120" fill="url(#fog)"/>
-<rect y="{HORIZON - 1}" width="{W}" height="2" fill="#f9a8d4" opacity=".55"/>
+<rect y="{HORIZON - 1}" width="{W}" height="2" fill="#f9a8d4" opacity=".8"/>
 <rect width="{W}" height="{H}" fill="url(#fade)"/>
 
 <g class="kmove"><ellipse cx="0" cy="2" rx="38" ry="8" fill="#050816" opacity=".45"/>
@@ -250,10 +250,10 @@ text{{font-family:LB,Lato,'Segoe UI',system-ui,sans-serif}}
 <text class="fade" style="animation-delay:.4s" x="70" y="236" fill="{CREAM}" font-weight="900" font-size="84" letter-spacing="1">{NAME1}</text>
 <g class="fade" style="animation-delay:.55s"><text x="70" y="318" fill="{CREAM}" font-weight="900" font-size="84" letter-spacing="1">{NAME2}</text>
 <circle cx="{70 + name2_w + 22:.0f}" cy="308" r="9" fill="{GOLD}"/></g>
-<text class="fade" style="animation-delay:.8s" x="72" y="356" fill="#a5b4fc" font-weight="700" font-size="13" letter-spacing="3">{LABEL}</text>
+<text class="fade" style="animation-delay:.8s" x="72" y="356" fill="#e0e7ff" font-weight="700" font-size="13" letter-spacing="3">{LABEL}</text>
 {roles}
 <g transform="translate(72,428)"><g class="fade" style="animation-delay:1s">
-<rect width="{pill_w:.0f}" height="42" rx="21" fill="#0b0f2e" fill-opacity=".72" stroke="#fff" stroke-opacity=".28"/>
+<rect width="{pill_w:.0f}" height="42" rx="21" fill="#1b2262" fill-opacity=".62" stroke="#fff" stroke-opacity=".28"/>
 <g transform="translate(25,30) scale(.2)" fill="{GOLD}"><path d="M-40,0 Q-42,-16 -27,-20 L27,-20 Q42,-16 40,0 Z M-22,-20 Q-12,-40 -12,-58 L12,-58 Q12,-40 22,-20 Z"/><ellipse cx="0" cy="-60" rx="24" ry="6.5"/><circle cx="0" cy="-88" r="27"/></g>
 <text x="46" y="26.5" font-weight="700" font-size="15" fill="#e0e7ff"><tspan fill="{GOLD}">{PILL_A}</tspan>{PILL_B}</text></g></g>
 </g>
