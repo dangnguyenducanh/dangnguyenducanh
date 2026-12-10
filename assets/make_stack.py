@@ -1,4 +1,4 @@
-"""Generate assets/stack.svg: the tech stack as one row of skillicons.dev-style tiles.
+"""Generate assets/tech-stack.svg: the tech stack as one row of skillicons.dev-style tiles.
 
 Tiles are the skill-icons source files (MIT, github.com/tandpfun/skill-icons); the ones it lacks (OWN) are
 Simple Icons glyphs (CC0, assets/fonts/brands.json) drawn on the same dark tile. Edit STACK and rerun:
@@ -33,9 +33,9 @@ def main():
     body = "".join(f'<g transform="translate({i * 300}, 0)">{tile(n)}</g>' for i, n in enumerate(STACK))
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
            f'width="{w * 48 / 256:g}" height="48" viewBox="0 0 {w} 256" fill="none">{body}</svg>\n')
-    with open(os.path.join(HERE, "stack.svg"), "w", encoding="utf-8") as f:
+    with open(os.path.join(HERE, "tech-stack.svg"), "w", encoding="utf-8") as f:
         f.write(svg)
-    print(f"wrote stack.svg ({len(STACK)} tiles)")
+    print(f"wrote tech-stack.svg ({len(STACK)} tiles)")
 
 
 if __name__ == "__main__":
